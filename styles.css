@@ -1,0 +1,49 @@
+body {
+  background-color: #66ff88; /* фон */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  flex-direction: column;
+}
+
+.title {
+  background-color: #0047ff; /* синий фон */
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.traffic-light {
+  background-color: black;
+  width: 120px;
+  height: 260px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  padding: 10px 0;
+}
+
+.light {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 2px solid #00ff00; /* зелёная обводка */
+}
+
+.red {
+  background-color: red;
+}
+
+.yellow {
+  background-color: yellow;
+}
+
+.green {
+  background-color: lime;
+}
